@@ -5,5 +5,5 @@ i18n_title: pci.clienttab
 icon: fa-credit-card-alt
 listing_link: /show/listing/pci/pci
 search_key: name
-i18nEmptyResult: pci.no_pci
+i18n_empty_result: pci.no_pci
 badge: count
