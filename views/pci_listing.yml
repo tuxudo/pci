@@ -1,4 +1,4 @@
-i18n_title: pci.reporttitle
+i18n_title: pci.clienttab
 not_null_column: name
 table:
   - column: machine.computer_name

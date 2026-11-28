@@ -1,5 +1,6 @@
 <div id="pci-tab"></div>
-<h2 data-i18n="pci.clienttab"></h2>
+
+<h2><span data-i18n="pci.pci"></span></h2>
 
 <div id="pci-msg" data-i18n="listing.loading" class="col-lg-12 text-center"></div>
 

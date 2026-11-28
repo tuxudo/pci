@@ -68,7 +68,7 @@ class Pci_model extends \Model {
 			throw new Exception("Error Processing Request: No property list found", 1);
 		}
 
-		// Delete previous set        
+		// Delete previous set
 		$this->deleteWhere('serial_number=?', $this->serial_number);
 
 		$parser = new CFPropertyList();
@@ -78,7 +78,7 @@ class Pci_model extends \Model {
 		foreach ($myList as $device) {
 
 			// Check if we have a name
-			if( ! array_key_exists("name", $device)){
+			if( ! is_array($device) || ! array_key_exists("name", $device)){
 				continue;
 			}
 

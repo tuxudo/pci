@@ -1,1 +1,6 @@
-{"name":"tuxudo/pci","license":"MIT","description":"PCI module for munkireport."}
+{
+    "name": "tuxudo/pci",
+    "license": "MIT",
+    "description": "PCI module for munkireport.",
+    "homepage": "https://github.com/tuxudo/pci"
+}
